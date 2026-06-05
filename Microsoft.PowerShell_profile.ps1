@@ -43,6 +43,7 @@ function ..  { Set-Location .. }
 function ~   { Set-Location $HOME }
 function pkill($name) { Get-Process $name -EA 0 | Stop-Process -Force }
 function envs { Get-ChildItem Env: }
+function django { uv run python manage.py $args }
 
 # git shortcuts
 function gss { git status $args }
